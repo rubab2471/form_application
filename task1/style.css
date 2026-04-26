@@ -1,0 +1,16 @@
+body {
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    text-align: center;
+    color: #2b6ca1;
+}
+
+input {
+    margin: 50px;
+    padding: 8px;
+    color: rgb(8, 12, 11);
+}
+
+button {
+    padding: 8px 15px;
+    color: rgb(19, 19, 19);
+}
